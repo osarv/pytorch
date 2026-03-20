@@ -1,2 +1,2 @@
-all: main.py
-	python3 main.py
+all: example.py
+	python3 example.py
